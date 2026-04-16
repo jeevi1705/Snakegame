@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snake World Neon</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="header">
+            <h1 class="neon-text">SNAKE<span class="neon-pink">WORLD</span></h1>
+            <div class="scores">
+                <div class="score-box">
+                    <span>SCORE</span>
+                    <span id="currentScore" class="neon-text-blue">0</span>
+                </div>
+                <div class="score-box">
+                    <span>HIGH SCORE</span>
+                    <span id="highScore" class="neon-text-pink">0</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="canvas-wrapper">
+            <canvas id="gameCanvas" width="400" height="400"></canvas>
+            <div id="gameOverScreen" class="overlay hidden">
+                <h2 class="neon-text warning">SYSTEM FAILURE</h2>
+                <p>FINAL SCORE: <span id="finalScore" class="neon-text-blue">0</span></p>
+                <button id="restartBtn" class="cyber-btn">REBOOT_SYSTEM</button>
+            </div>
+            <div id="startScreen" class="overlay">
+                <h2 class="neon-text">INITIATE SEQUENCE</h2>
+                <p>Use Arrow Keys to Navigate</p>
+                <button id="startBtn" class="cyber-btn">START_SEQUENCE</button>
+            </div>
+        </div>
+        <div class="controls" style="display: flex; gap: 20px; justify-content: center; width: 100%;">
+            <button id="pauseBtn" class="cyber-btn" disabled>PAUSE</button>
+            <button id="resumeBtn" class="cyber-btn" disabled>RESUME</button>
+        </div>
+        
+        <div class="footer">
+            <p>SPEED INCREASES EVERY 3 POINTS</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
